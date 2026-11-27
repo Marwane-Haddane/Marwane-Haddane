@@ -20,7 +20,7 @@ My interests span ethical hacking, workflow automation, computer vision, and rob
 
 | App | What it does | Android | Windows / Web |
 |---|---|---|---|
-| **[LapTab](https://github.com/Marwane-Haddane/LapTab)** | File conversion, a clipping shelf, and a teleprompter for Windows | — | [Download installer](https://github.com/Marwane-Haddane/LapTab/releases/download/v0.1.1/LapTab-Setup-0.1.1-win-x64.exe) |
+| **[LapTab](https://github.com/Marwane-Haddane/LapTab)** | File conversion, a clipping shelf, and a teleprompter for Windows | — | [Download installer](https://github.com/Marwane-Haddane/LapTab/releases/download/v0.1.2/LapTab-Setup-0.1.2-win-x64.exe) |
 | **[SlideLink](https://github.com/Marwane-Haddane/slidelink)** | Phone trackpad, presentation remote, and screen preview | [Download APK](https://github.com/Marwane-Haddane/slidelink/releases/download/v0.3.0/SlideLink-Android-0.3.0.apk) | [Download installer](https://github.com/Marwane-Haddane/slidelink/releases/download/v0.3.0/SlideLink-Windows-Setup-0.3.0.exe) |
 | **[Orbit](https://github.com/Marwane-Haddane/orbit)** | Phone companion for a Windows PC | [Download APK](https://github.com/Marwane-Haddane/orbit/releases/download/v0.1.2/Orbit-Android.apk) | [Download Windows ZIP](https://github.com/Marwane-Haddane/orbit/releases/download/v0.1.2/Orbit-Windows-x64.zip) |
 | **[Moru](https://github.com/Marwane-Haddane/moru-desktop)** | AI desktop companion for Windows | — | [Download Windows ZIP](https://github.com/Marwane-Haddane/moru-desktop/releases/download/v0.2.0-preview.1/Moru-0.2.0-win-x64.zip) |
