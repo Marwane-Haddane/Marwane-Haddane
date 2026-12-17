@@ -97,7 +97,9 @@ Downloads are hosted in each app's own repository. Private repository downloads 
 
 ### Activity
 
-GitHub keeps my contribution calendar current on my [profile](https://github.com/Marwane-Haddane?tab=overview), including the latest activity and streak.
+<a href="https://github.com/Marwane-Haddane?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/activity-v2-light.svg"><img src="assets/activity-v2-light.svg" alt="Marwane Haddane GitHub contribution calendar, 580 contributions in 2026, snapshot 17 December 2026" width="100%"></picture></a>
+
+[View live contributions on GitHub](https://github.com/Marwane-Haddane?tab=overview)
 
 <details>
 <summary>Coding practice · LeetCode</summary>
