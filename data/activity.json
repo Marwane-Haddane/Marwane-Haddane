@@ -1,236 +1,6 @@
 {
   "days": [
     {
-      "date": "2025-11-16",
-      "level": 0,
-      "text": "No contributions on November 16th."
-    },
-    {
-      "date": "2025-11-17",
-      "level": 0,
-      "text": "No contributions on November 17th."
-    },
-    {
-      "date": "2025-11-18",
-      "level": 0,
-      "text": "No contributions on November 18th."
-    },
-    {
-      "date": "2025-11-19",
-      "level": 0,
-      "text": "No contributions on November 19th."
-    },
-    {
-      "date": "2025-11-20",
-      "level": 0,
-      "text": "No contributions on November 20th."
-    },
-    {
-      "date": "2025-11-21",
-      "level": 0,
-      "text": "No contributions on November 21st."
-    },
-    {
-      "date": "2025-11-22",
-      "level": 0,
-      "text": "No contributions on November 22nd."
-    },
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "text": "No contributions on November 23rd."
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "text": "No contributions on November 24th."
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "text": "No contributions on November 25th."
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "text": "No contributions on November 26th."
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "text": "No contributions on November 27th."
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "text": "No contributions on November 28th."
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "text": "No contributions on November 29th."
-    },
-    {
-      "date": "2025-11-30",
-      "level": 0,
-      "text": "No contributions on November 30th."
-    },
-    {
-      "date": "2025-12-01",
-      "level": 0,
-      "text": "No contributions on December 1st."
-    },
-    {
-      "date": "2025-12-02",
-      "level": 0,
-      "text": "No contributions on December 2nd."
-    },
-    {
-      "date": "2025-12-03",
-      "level": 0,
-      "text": "No contributions on December 3rd."
-    },
-    {
-      "date": "2025-12-04",
-      "level": 0,
-      "text": "No contributions on December 4th."
-    },
-    {
-      "date": "2025-12-05",
-      "level": 0,
-      "text": "No contributions on December 5th."
-    },
-    {
-      "date": "2025-12-06",
-      "level": 0,
-      "text": "No contributions on December 6th."
-    },
-    {
-      "date": "2025-12-07",
-      "level": 0,
-      "text": "No contributions on December 7th."
-    },
-    {
-      "date": "2025-12-08",
-      "level": 0,
-      "text": "No contributions on December 8th."
-    },
-    {
-      "date": "2025-12-09",
-      "level": 0,
-      "text": "No contributions on December 9th."
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0,
-      "text": "No contributions on December 10th."
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0,
-      "text": "No contributions on December 11th."
-    },
-    {
-      "date": "2025-12-12",
-      "level": 0,
-      "text": "No contributions on December 12th."
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "text": "No contributions on December 13th."
-    },
-    {
-      "date": "2025-12-14",
-      "level": 0,
-      "text": "No contributions on December 14th."
-    },
-    {
-      "date": "2025-12-15",
-      "level": 0,
-      "text": "No contributions on December 15th."
-    },
-    {
-      "date": "2025-12-16",
-      "level": 0,
-      "text": "No contributions on December 16th."
-    },
-    {
-      "date": "2025-12-17",
-      "level": 0,
-      "text": "No contributions on December 17th."
-    },
-    {
-      "date": "2025-12-18",
-      "level": 0,
-      "text": "No contributions on December 18th."
-    },
-    {
-      "date": "2025-12-19",
-      "level": 0,
-      "text": "No contributions on December 19th."
-    },
-    {
-      "date": "2025-12-20",
-      "level": 0,
-      "text": "No contributions on December 20th."
-    },
-    {
-      "date": "2025-12-21",
-      "level": 0,
-      "text": "No contributions on December 21st."
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0,
-      "text": "No contributions on December 22nd."
-    },
-    {
-      "date": "2025-12-23",
-      "level": 0,
-      "text": "No contributions on December 23rd."
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0,
-      "text": "No contributions on December 24th."
-    },
-    {
-      "date": "2025-12-25",
-      "level": 0,
-      "text": "No contributions on December 25th."
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0,
-      "text": "No contributions on December 26th."
-    },
-    {
-      "date": "2025-12-27",
-      "level": 0,
-      "text": "No contributions on December 27th."
-    },
-    {
-      "date": "2025-12-28",
-      "level": 0,
-      "text": "No contributions on December 28th."
-    },
-    {
-      "date": "2025-12-29",
-      "level": 0,
-      "text": "No contributions on December 29th."
-    },
-    {
-      "date": "2025-12-30",
-      "level": 0,
-      "text": "No contributions on December 30th."
-    },
-    {
-      "date": "2025-12-31",
-      "level": 0,
-      "text": "No contributions on December 31st."
-    },
-    {
       "date": "2026-01-01",
       "level": 0,
       "text": "No contributions on January 1st."
@@ -363,12 +133,12 @@
     {
       "date": "2026-01-27",
       "level": 1,
-      "text": "2 contributions on January 27th."
+      "text": "3 contributions on January 27th."
     },
     {
       "date": "2026-01-28",
       "level": 1,
-      "text": "1 contribution on January 28th."
+      "text": "2 contributions on January 28th."
     },
     {
       "date": "2026-01-29",
@@ -378,7 +148,7 @@
     {
       "date": "2026-01-30",
       "level": 1,
-      "text": "1 contribution on January 30th."
+      "text": "2 contributions on January 30th."
     },
     {
       "date": "2026-01-31",
@@ -647,13 +417,13 @@
     },
     {
       "date": "2026-03-25",
-      "level": 1,
-      "text": "5 contributions on March 25th."
+      "level": 2,
+      "text": "9 contributions on March 25th."
     },
     {
       "date": "2026-03-26",
       "level": 1,
-      "text": "2 contributions on March 26th."
+      "text": "4 contributions on March 26th."
     },
     {
       "date": "2026-03-27",
@@ -668,7 +438,7 @@
     {
       "date": "2026-03-29",
       "level": 1,
-      "text": "3 contributions on March 29th."
+      "text": "6 contributions on March 29th."
     },
     {
       "date": "2026-03-30",
@@ -688,7 +458,7 @@
     {
       "date": "2026-04-02",
       "level": 1,
-      "text": "4 contributions on April 2nd."
+      "text": "5 contributions on April 2nd."
     },
     {
       "date": "2026-04-03",
@@ -733,12 +503,12 @@
     {
       "date": "2026-04-11",
       "level": 1,
-      "text": "2 contributions on April 11th."
+      "text": "4 contributions on April 11th."
     },
     {
       "date": "2026-04-12",
-      "level": 3,
-      "text": "11 contributions on April 12th."
+      "level": 2,
+      "text": "14 contributions on April 12th."
     },
     {
       "date": "2026-04-13",
@@ -772,12 +542,12 @@
     },
     {
       "date": "2026-04-19",
-      "level": 3,
+      "level": 2,
       "text": "12 contributions on April 19th."
     },
     {
       "date": "2026-04-20",
-      "level": 4,
+      "level": 3,
       "text": "16 contributions on April 20th."
     },
     {
@@ -1018,7 +788,7 @@
     {
       "date": "2026-06-07",
       "level": 2,
-      "text": "6 contributions on June 7th."
+      "text": "8 contributions on June 7th."
     },
     {
       "date": "2026-06-08",
@@ -1307,7 +1077,7 @@
     },
     {
       "date": "2026-08-04",
-      "level": 2,
+      "level": 1,
       "text": "6 contributions on August 4th."
     },
     {
@@ -1318,32 +1088,32 @@
     {
       "date": "2026-08-06",
       "level": 2,
-      "text": "10 contributions on August 6th."
+      "text": "12 contributions on August 6th."
     },
     {
       "date": "2026-08-07",
-      "level": 1,
-      "text": "1 contribution on August 7th."
+      "level": 3,
+      "text": "17 contributions on August 7th."
     },
     {
       "date": "2026-08-08",
-      "level": 0,
-      "text": "No contributions on August 8th."
+      "level": 4,
+      "text": "25 contributions on August 8th."
     },
     {
       "date": "2026-08-09",
-      "level": 0,
-      "text": "No contributions on August 9th."
+      "level": 3,
+      "text": "15 contributions on August 9th."
     },
     {
       "date": "2026-08-10",
-      "level": 0,
-      "text": "No contributions on August 10th."
+      "level": 2,
+      "text": "14 contributions on August 10th."
     },
     {
       "date": "2026-08-11",
-      "level": 1,
-      "text": "3 contributions on August 11th."
+      "level": 2,
+      "text": "8 contributions on August 11th."
     },
     {
       "date": "2026-08-12",
@@ -1352,13 +1122,13 @@
     },
     {
       "date": "2026-08-13",
-      "level": 0,
-      "text": "No contributions on August 13th."
+      "level": 1,
+      "text": "5 contributions on August 13th."
     },
     {
       "date": "2026-08-14",
-      "level": 0,
-      "text": "No contributions on August 14th."
+      "level": 2,
+      "text": "8 contributions on August 14th."
     },
     {
       "date": "2026-08-15",
@@ -1368,11 +1138,11 @@
     {
       "date": "2026-08-16",
       "level": 4,
-      "text": "20 contributions on August 16th."
+      "text": "35 contributions on August 16th."
     },
     {
       "date": "2026-08-17",
-      "level": 2,
+      "level": 1,
       "text": "7 contributions on August 17th."
     },
     {
@@ -1548,7 +1318,7 @@
     {
       "date": "2026-09-21",
       "level": 1,
-      "text": "4 contributions on September 21st."
+      "text": "7 contributions on September 21st."
     },
     {
       "date": "2026-09-22",
@@ -1608,12 +1378,12 @@
     {
       "date": "2026-10-03",
       "level": 2,
-      "text": "7 contributions on October 3rd."
+      "text": "8 contributions on October 3rd."
     },
     {
       "date": "2026-10-04",
       "level": 1,
-      "text": "4 contributions on October 4th."
+      "text": "6 contributions on October 4th."
     },
     {
       "date": "2026-10-05",
@@ -1687,8 +1457,8 @@
     },
     {
       "date": "2026-10-19",
-      "level": 0,
-      "text": "No contributions on October 19th."
+      "level": 1,
+      "text": "1 contribution on October 19th."
     },
     {
       "date": "2026-10-20",
@@ -1708,22 +1478,22 @@
     {
       "date": "2026-10-23",
       "level": 2,
-      "text": "8 contributions on October 23rd."
+      "text": "9 contributions on October 23rd."
     },
     {
       "date": "2026-10-24",
       "level": 2,
-      "text": "8 contributions on October 24th."
+      "text": "9 contributions on October 24th."
     },
     {
       "date": "2026-10-25",
       "level": 2,
-      "text": "9 contributions on October 25th."
+      "text": "14 contributions on October 25th."
     },
     {
       "date": "2026-10-26",
-      "level": 3,
-      "text": "11 contributions on October 26th."
+      "level": 2,
+      "text": "14 contributions on October 26th."
     },
     {
       "date": "2026-10-27",
@@ -1818,7 +1588,7 @@
     {
       "date": "2026-11-14",
       "level": 2,
-      "text": "6 contributions on November 14th."
+      "text": "10 contributions on November 14th."
     },
     {
       "date": "2026-11-15",
@@ -1838,10 +1608,155 @@
     {
       "date": "2026-11-18",
       "level": 4,
-      "text": "17 contributions on November 18th."
+      "text": "36 contributions on November 18th."
+    },
+    {
+      "date": "2026-11-19",
+      "level": 1,
+      "text": "7 contributions on November 19th."
+    },
+    {
+      "date": "2026-11-20",
+      "level": 4,
+      "text": "28 contributions on November 20th."
+    },
+    {
+      "date": "2026-11-21",
+      "level": 0,
+      "text": "No contributions on November 21st."
+    },
+    {
+      "date": "2026-11-22",
+      "level": 1,
+      "text": "4 contributions on November 22nd."
+    },
+    {
+      "date": "2026-11-23",
+      "level": 0,
+      "text": "No contributions on November 23rd."
+    },
+    {
+      "date": "2026-11-24",
+      "level": 0,
+      "text": "No contributions on November 24th."
+    },
+    {
+      "date": "2026-11-25",
+      "level": 0,
+      "text": "No contributions on November 25th."
+    },
+    {
+      "date": "2026-11-26",
+      "level": 0,
+      "text": "No contributions on November 26th."
+    },
+    {
+      "date": "2026-11-27",
+      "level": 2,
+      "text": "9 contributions on November 27th."
+    },
+    {
+      "date": "2026-11-28",
+      "level": 0,
+      "text": "No contributions on November 28th."
+    },
+    {
+      "date": "2026-11-29",
+      "level": 0,
+      "text": "No contributions on November 29th."
+    },
+    {
+      "date": "2026-11-30",
+      "level": 0,
+      "text": "No contributions on November 30th."
+    },
+    {
+      "date": "2026-12-01",
+      "level": 0,
+      "text": "No contributions on December 1st."
+    },
+    {
+      "date": "2026-12-02",
+      "level": 0,
+      "text": "No contributions on December 2nd."
+    },
+    {
+      "date": "2026-12-03",
+      "level": 0,
+      "text": "No contributions on December 3rd."
+    },
+    {
+      "date": "2026-12-04",
+      "level": 0,
+      "text": "No contributions on December 4th."
+    },
+    {
+      "date": "2026-12-05",
+      "level": 0,
+      "text": "No contributions on December 5th."
+    },
+    {
+      "date": "2026-12-06",
+      "level": 0,
+      "text": "No contributions on December 6th."
+    },
+    {
+      "date": "2026-12-07",
+      "level": 0,
+      "text": "No contributions on December 7th."
+    },
+    {
+      "date": "2026-12-08",
+      "level": 0,
+      "text": "No contributions on December 8th."
+    },
+    {
+      "date": "2026-12-09",
+      "level": 0,
+      "text": "No contributions on December 9th."
+    },
+    {
+      "date": "2026-12-10",
+      "level": 1,
+      "text": "2 contributions on December 10th."
+    },
+    {
+      "date": "2026-12-11",
+      "level": 0,
+      "text": "No contributions on December 11th."
+    },
+    {
+      "date": "2026-12-12",
+      "level": 1,
+      "text": "7 contributions on December 12th."
+    },
+    {
+      "date": "2026-12-13",
+      "level": 0,
+      "text": "No contributions on December 13th."
+    },
+    {
+      "date": "2026-12-14",
+      "level": 2,
+      "text": "13 contributions on December 14th."
+    },
+    {
+      "date": "2026-12-15",
+      "level": 1,
+      "text": "7 contributions on December 15th."
+    },
+    {
+      "date": "2026-12-16",
+      "level": 2,
+      "text": "12 contributions on December 16th."
+    },
+    {
+      "date": "2026-12-17",
+      "level": 3,
+      "text": "19 contributions on December 17th."
     }
   ],
-  "publicCount": 20,
-  "updated": "18 Nov 2026",
+  "publicCount": 23,
+  "updated": "17 Dec 2026",
   "source": "https://github.com/Marwane-Haddane"
 }
