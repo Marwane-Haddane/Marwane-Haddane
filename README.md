@@ -22,17 +22,17 @@ Many of my projects are in private GitHub repositories. If you’d like to explo
 
 | App | What it does | Android | Windows / Web |
 |---|---|---|---|
-| **[LapTab](https://github.com/Marwane-Haddane/LapTab)** | File conversion, a clipping shelf, and a teleprompter for Windows | — | [Download installer](https://github.com/Marwane-Haddane/LapTab/releases/download/v0.1.2/LapTab-Setup-0.1.2-win-x64.exe) |
+| **[LapTab](https://github.com/Marwane-Haddane/LapTab)** | Windows file tools, a clipping shelf, a teleprompter, and Android Phone Focus | [Download test APK](https://github.com/Marwane-Haddane/LapTab/releases/latest/download/LapTab-Focus-0.2.1-test.apk) | [Download installer](https://github.com/Marwane-Haddane/LapTab/releases/latest/download/LapTab-Setup-0.1.17-win-x64.exe) |
 | **[SlideLink](https://github.com/Marwane-Haddane/slidelink)** | Phone trackpad, presentation remote, and screen preview | [Download APK](https://github.com/Marwane-Haddane/slidelink/releases/download/v0.3.0/SlideLink-Android-0.3.0.apk) | [Download installer](https://github.com/Marwane-Haddane/slidelink/releases/download/v0.3.0/SlideLink-Windows-Setup-0.3.0.exe) |
 | **[Orbit](https://github.com/Marwane-Haddane/orbit)** | Phone companion for a Windows PC | [Download APK](https://github.com/Marwane-Haddane/orbit/releases/download/v0.1.2/Orbit-Android.apk) | [Download Windows ZIP](https://github.com/Marwane-Haddane/orbit/releases/download/v0.1.2/Orbit-Windows-x64.zip) |
 | **[Moru](https://github.com/Marwane-Haddane/moru-desktop)** | AI desktop companion for Windows | — | [Download Windows ZIP](https://github.com/Marwane-Haddane/moru-desktop/releases/download/v0.2.0-preview.1/Moru-0.2.0-win-x64.zip) |
 | **[Rihlaty / RIHLA](https://github.com/Marwane-Haddane/rihla-app)** | Morocco travel, trip planning, and native maps | [Download APK](https://github.com/Marwane-Haddane/rihla-app/releases/latest/download/RIHLA-Android.apk) | — |
 | **[BaraSalfa](https://github.com/Marwane-Haddane/barasalfa-app)** | Arabic social-deduction party game | [Download APK](https://github.com/Marwane-Haddane/barasalfa-app/releases/download/v1.0.0/Barasalfa-1.0.0-android.apk) | [Play web](https://bara-salfa-by-marwane.web.app/) |
-| **[La Belle Maison / Furniture](https://github.com/Marwane-Haddane/furniture-mobile-app)** | Furniture browsing and ordering prototype | [Download APK](https://github.com/Marwane-Haddane/furniture-mobile-app/releases/latest/download/Furniture-Android.apk) | [Visit website](https://labelle-maison.web.app/) |
+| **[La Belle Maison / Furniture](https://github.com/Marwane-Haddane/furniture-mobile-app)** | Furniture browsing and ordering prototype | [Download APK](https://github.com/Marwane-Haddane/furniture-mobile-app/releases/latest/download/la-belle-maison-v0.2.0-arm64.apk) | [Visit website](https://labelle-maison.web.app/) |
 | **[MySoil / Turbati](https://github.com/Marwane-Haddane/mysoil-app)** | Parcel mapping and agricultural information | [Download APK (arm64)](https://github.com/Marwane-Haddane/mysoil-app/releases/latest/download/MySoil-Android-arm64.apk) | — |
-| **[AIRA](https://github.com/Marwane-Haddane/AIRA)** | Dobot Magician drawing studio with local AI portraits | — | [Download installer](https://github.com/Marwane-Haddane/AIRA/releases/download/v1.0.0/AIRA-Setup-1.0.0.exe) |
+| **[AIRA · Dobot Magician](https://github.com/Marwane-Haddane/AIRA)** | Dobot Magician drawing studio with local AI portraits | — | [Download installer](https://github.com/Marwane-Haddane/AIRA/releases/latest/download/AIRA-Setup-1.0.1.exe) |
 | **[RoboControl](https://github.com/Marwane-Haddane/RoboControl-mobileApp)** | Bluetooth controller for robots, cars and hexapods | [Download APK](https://github.com/Marwane-Haddane/RoboControl-mobileApp/releases/download/v1.5.1/RoboContol-1.5.1-android.apk) | [Visit website](https://robogenius.dev/) |
-| **[ENSA Games](https://github.com/Marwane-Haddane/ensaf-campus-game)** | 3D campus game: incident response + zombie mode | — | [Download Windows ZIP](https://github.com/Marwane-Haddane/ensaf-campus-game/releases/download/v0.1.0/ENSA-Games-Windows.zip) |
+| **[ENSA Games](https://github.com/Marwane-Haddane/ensaf-campus-game)** | 3D campus game: incident response + zombie mode | — | [Download Windows ZIP](https://github.com/Marwane-Haddane/ensaf-campus-game/releases/latest/download/ENSA-Games-Windows-v0.3.0.zip) |
 | **[CYD Memory Combo](https://github.com/Marwane-Haddane/cyd-ps4-memory-game)** | ESP32 CYD memory game with a PS4 controller | — | [Flash from browser](https://marwane-haddane.github.io/cyd-ps4-memory-game/) · [Firmware](https://github.com/Marwane-Haddane/cyd-ps4-memory-game/releases/latest) |
 
 **Latest updates:** [LapTab](https://github.com/Marwane-Haddane/LapTab/releases) · [AIRA](https://github.com/Marwane-Haddane/AIRA/releases) · [SlideLink](https://github.com/Marwane-Haddane/slidelink/releases) · [Orbit](https://github.com/Marwane-Haddane/orbit/releases) · [Moru](https://github.com/Marwane-Haddane/moru-desktop/releases) · [RIHLA](https://github.com/Marwane-Haddane/rihla-app/releases) · [Furniture](https://github.com/Marwane-Haddane/furniture-mobile-app/releases) · [MySoil](https://github.com/Marwane-Haddane/mysoil-app/releases) · [BaraSalfa](https://github.com/Marwane-Haddane/barasalfa-app/releases) · [RoboControl](https://github.com/Marwane-Haddane/RoboControl-mobileApp/releases) · [ENSA Games](https://github.com/Marwane-Haddane/ensaf-campus-game/releases) · [CYD Memory Combo](https://github.com/Marwane-Haddane/cyd-ps4-memory-game/releases).
@@ -97,9 +97,7 @@ Downloads are hosted in each app's own repository. Private repository downloads 
 
 ### Activity
 
-<a href="https://github.com/Marwane-Haddane?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/activity-v2-light.svg"><img src="assets/activity-v2-light.svg" alt="Marwane Haddane contribution calendar and streak statistics, snapshot 18 November 2026" width="100%"></picture></a>
-
-[View contributions on GitHub](https://github.com/Marwane-Haddane?tab=overview)
+GitHub keeps my contribution calendar current on my [profile](https://github.com/Marwane-Haddane?tab=overview), including the latest activity and streak.
 
 <details>
 <summary>Coding practice · LeetCode</summary>
