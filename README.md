@@ -10,6 +10,8 @@ My interests span ethical hacking, workflow automation, computer vision, and rob
 
 **Seeking an international research internship in cybersecurity or AI for Summer 2027.**
 
+Many of my projects are in private GitHub repositories. If you’d like to explore, test, or contribute to one, feel free to message me and I’ll share the relevant details.
+
 ### Education & community
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/community-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/community-light.svg"><img src="assets/community-dark.svg" width="100%" alt="ENSA Fès, RoboGenius, GDGoC ENSAF and SECOPS"></picture>
