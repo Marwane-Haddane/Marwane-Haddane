@@ -1,8 +1,12 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-dark.svg" width="100%" alt="Marwane Haddane — Cybersecurity, AI and software"></picture>
+<p align="center">
+  <img src="./assets/Hero.svg" width="100%" alt="Marwane Haddane"/>
+</p>
 
 <p align="center"><a href="https://marwane-haddane.web.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/marwane-haddane/">LinkedIn</a> · <a href="mailto:marwanehaddane5@gmail.com">Email</a></p>
 
-### About
+## About
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-dark.svg" width="100%" alt="Marwane Haddane — Cybersecurity, AI and software"></picture>
 
 I’m **Marwane Haddane**, a fourth-year **Cybersecurity and Digital Development** student at **ENSA Fès** (Class of 2028). I build security tools, AI prototypes, web and mobile applications, and connected systems.
 
@@ -12,13 +16,13 @@ My interests span ethical hacking, workflow automation, computer vision, and rob
 
 Many of my projects are in private GitHub repositories. If you’d like to explore, test, or contribute to one, feel free to message me and I’ll share the relevant details.
 
-### Education & community
+## Education & community
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/community-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/community-light.svg"><img src="assets/community-dark.svg" width="100%" alt="ENSA Fès, RoboGenius, GDGoC ENSAF and SECOPS"></picture>
 
 **Recognition:** 1st Prize · GDG OpportunAI · Casablanca, 2025.
 
-### Download my apps
+## Download my apps
 
 | App | What it does | Android | Windows / Web |
 |---|---|---|---|
@@ -39,11 +43,11 @@ Many of my projects are in private GitHub repositories. If you’d like to explo
 
 Downloads are hosted in each app's own repository. Private repository downloads require GitHub access. These are development builds; SlideLink and Orbit use a companion desktop app for their PC features.
 
-### Stack
+## Stack
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack-dark.svg" width="100%" alt="Tech stack: languages, web, mobile, AI and embedded systems"></picture>
 
-### Certifications
+## Certifications
 
 <a href="https://marwane-haddane.github.io/Marwane-Haddane/certificates/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-wall-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cert-wall-v2-light.svg"><img src="assets/cert-wall-v2-dark.svg" width="100%" alt="20 certificates earned by Marwane Haddane"></picture></a>
 
@@ -95,7 +99,7 @@ Downloads are hosted in each app's own repository. Private repository downloads 
   <a href="https://github.com/Marwane-Haddane?tab=repositories"><img align="center" src="https://github-readme-stats-matin.vercel.app/api/top-langs/?username=Marwane-Haddane&amp;layout=compact&amp;theme=react" alt="Marwane's most-used GitHub languages" width="39%" /></a>
 </div>
 
-### Activity
+## Activity
 
 <a href="https://github.com/Marwane-Haddane?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/activity-v2-light.svg"><img src="assets/activity-v2-light.svg" alt="Marwane Haddane GitHub contribution calendar, 580 contributions in 2026, snapshot 17 December 2026" width="100%"></picture></a>
 
